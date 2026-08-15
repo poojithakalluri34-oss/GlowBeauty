@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | GlowBeauty</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+     ===================================================== -->
+
+<header class="navbar">
+
+
+    <a href="index.html"
+       class="logo">
+
+        <i class="fa-solid fa-sparkles"></i>
+
+        GlowBeauty
+
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="products.html">
+            Products
+        </a>
+
+        <a href="product-details.html">
+            Details
+        </a>
+
+        <a href="profile.html"
+           class="active">
+
+            Profile
+
+        </a>
+
+    </nav>
+
+
+    <div class="nav-icons">
+
+        <a href="login.html"
+           title="Login">
+
+            <i class="fa-regular fa-user"></i>
+
+        </a>
+
+
+        <a href="cart.html"
+           title="Cart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     PROFILE HEADER
+     ===================================================== -->
+
+<section class="profile-header">
+
+    <div class="profile-header-content">
+
+        <p>
+            GLOWBEAUTY ACCOUNT
+        </p>
+
+        <h1>
+            My Profile
+        </h1>
+
+        <span>
+            Manage your account and personal information.
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROFILE SECTION
+     ===================================================== -->
+
+<section class="profile-section">
+
+
+    <div class="profile-container">
+
+
+        <!-- =================================================
+             LEFT PROFILE CARD
+             ================================================= -->
+
+        <div class="profile-card">
+
+
+            <!-- PROFILE PICTURE -->
+
+            <div class="profile-picture-container">
+
+
+                <div class="profile-picture">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="change-picture-btn"
+                    onclick="document.getElementById('profileImageInput').click()">
+
+                    <i class="fa-solid fa-camera"></i>
+
+                </button>
+
+
+            </div>
+
+
+            <!-- HIDDEN IMAGE INPUT -->
+
+            <input
+                type="file"
+                id="profileImageInput"
+                accept="image/png,image/jpeg,image/jpg"
+                style="display:none;">
+
+
+
+            <h2 id="profileName">
+                GlowBeauty User
+            </h2>
+
+
+            <p
+                class="profile-email"
+                id="profileEmail">
+
+                user@example.com
+
+            </p>
+
+
+            <span class="user-badge">
+
+                <i class="fa-solid fa-star"></i>
+
+                Beauty Member
+
+            </span>
+
+
+
+            <!-- PROFILE BUTTONS -->
+
+            <div class="profile-card-buttons">
+
+
+                <button
+                    type="button"
+                    class="profile-edit-btn"
+                    onclick="showEditProfile()">
+
+                    <i class="fa-solid fa-pen"></i>
+
+                    Edit Profile
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="profile-logout-btn"
+                    onclick="logoutUser()">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             RIGHT INFORMATION
+             ================================================= -->
+
+        <div class="profile-information">
+
+
+
+            <!-- PERSONAL INFORMATION -->
+
+            <div class="profile-box">
+
+
+                <div class="profile-box-header">
+
+                    <div>
+
+                        <p>
+                            ACCOUNT
+                        </p>
+
+                        <h2>
+                            Personal Information
+                        </h2>
+
+                    </div>
+
+
+                    <i
+                        class="fa-solid fa-user"
+                        style="
+                        color:#d85b86;
+                        font-size:24px;
+                        ">
+                    </i>
+
+                </div>
+
+
+
+                <div
+                    class="profile-details-grid"
+                    style="
+                    display:grid;
+                    grid-template-columns:1fr 1fr;
+                    gap:20px;
+                    ">
+
+
+                    <div>
+
+                        <small
+                            style="
+                            color:#999;
+                            display:block;
+                            margin-bottom:5px;
+                            ">
+
+                            Full Name
+
+                        </small>
+
+
+                        <strong id="displayName">
+                            GlowBeauty User
+                        </strong>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <small
+                            style="
+                            color:#999;
+                            display:block;
+                            margin-bottom:5px;
+                            ">
+
+                            Email Address
+
+                        </small>
+
+
+                        <strong id="displayEmail">
+                            user@example.com
+                        </strong>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <small
+                            style="
+                            color:#999;
+                            display:block;
+                            margin-bottom:5px;
+                            ">
+
+                            Phone Number
+
+                        </small>
+
+
+                        <strong id="displayPhone">
+                            +91 98765 43210
+                        </strong>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <small
+                            style="
+                            color:#999;
+                            display:block;
+                            margin-bottom:5px;
+                            ">
+
+                            Location
+
+                        </small>
+
+
+                        <strong>
+                            India
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- BEAUTY PREFERENCES -->
+
+            <div class="profile-box">
+
+
+                <div class="profile-box-header">
+
+                    <div>
+
+                        <p>
+                            PREFERENCES
+                        </p>
+
+                        <h2>
+                            Beauty Interests
+                        </h2>
+
+                    </div>
+
+
+                    <i
+                        class="fa-solid fa-heart"
+                        style="
+                        color:#d85b86;
+                        font-size:24px;
+                        ">
+                    </i>
+
+                </div>
+
+
+
+                <div
+                    style="
+                    display:grid;
+                    grid-template-columns:repeat(2,1fr);
+                    gap:15px;
+                    ">
+
+
+                    <div
+                        style="
+                        padding:18px;
+                        background:#fff9fb;
+                        border:1px solid #f3dfe7;
+                        border-radius:12px;
+                        ">
+
+                        <i
+                            class="fa-solid fa-droplet"
+                            style="
+                            color:#d85b86;
+                            margin-right:8px;
+                            ">
+                        </i>
+
+                        <strong>
+                            Skincare
+                        </strong>
+
+                    </div>
+
+
+
+                    <div
+                        style="
+                        padding:18px;
+                        background:#fff9fb;
+                        border:1px solid #f3dfe7;
+                        border-radius:12px;
+                        ">
+
+                        <i
+                            class="fa-solid fa-palette"
+                            style="
+                            color:#d85b86;
+                            margin-right:8px;
+                            ">
+                        </i>
+
+                        <strong>
+                            Makeup
+                        </strong>
+
+                    </div>
+
+
+
+                    <div
+                        style="
+                        padding:18px;
+                        background:#fff9fb;
+                        border:1px solid #f3dfe7;
+                        border-radius:12px;
+                        ">
+
+                        <i
+                            class="fa-solid fa-wand-magic-sparkles"
+                            style="
+                            color:#d85b86;
+                            margin-right:8px;
+                            ">
+                        </i>
+
+                        <strong>
+                            Haircare
+                        </strong>
+
+                    </div>
+
+
+
+                    <div
+                        style="
+                        padding:18px;
+                        background:#fff9fb;
+                        border:1px solid #f3dfe7;
+                        border-radius:12px;
+                        ">
+
+                        <i
+                            class="fa-solid fa-spray-can-sparkles"
+                            style="
+                            color:#d85b86;
+                            margin-right:8px;
+                            ">
+                        </i>
+
+                        <strong>
+                            Fragrance
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- QUICK ACTIONS -->
+
+            <div class="profile-box">
+
+
+                <div class="profile-box-header">
+
+                    <div>
+
+                        <p>
+                            QUICK ACTIONS
+                        </p>
+
+                        <h2>
+                            Explore GlowBeauty
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+                <div
+                    style="
+                    display:grid;
+                    grid-template-columns:repeat(3,1fr);
+                    gap:15px;
+                    ">
+
+
+                    <a
+                        href="products.html"
+                        style="
+                        padding:20px;
+                        background:#fde8f0;
+                        color:#d85b86;
+                        border-radius:12px;
+                        text-align:center;
+                        font-weight:bold;
+                        ">
+
+                        <i
+                            class="fa-solid fa-bag-shopping"
+                            style="
+                            display:block;
+                            font-size:25px;
+                            margin-bottom:8px;
+                            ">
+                        </i>
+
+                        Shop Products
+
+                    </a>
+
+
+
+                    <a
+                        href="product-details.html"
+                        style="
+                        padding:20px;
+                        background:#fde8f0;
+                        color:#d85b86;
+                        border-radius:12px;
+                        text-align:center;
+                        font-weight:bold;
+                        ">
+
+                        <i
+                            class="fa-solid fa-sparkles"
+                            style="
+                            display:block;
+                            font-size:25px;
+                            margin-bottom:8px;
+                            ">
+                        </i>
+
+                        Product Details
+
+                    </a>
+
+
+
+                    <a
+                        href="cart.html"
+                        style="
+                        padding:20px;
+                        background:#fde8f0;
+                        color:#d85b86;
+                        border-radius:12px;
+                        text-align:center;
+                        font-weight:bold;
+                        ">
+
+                        <i
+                            class="fa-solid fa-cart-shopping"
+                            style="
+                            display:block;
+                            font-size:25px;
+                            margin-bottom:8px;
+                            ">
+                        </i>
+
+                        My Cart
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- EDIT PROFILE FORM -->
+
+            <div
+                class="profile-box"
+                id="editProfileBox"
+                style="display:none;">
+
+
+                <div class="profile-box-header">
+
+                    <div>
+
+                        <p>
+                            UPDATE ACCOUNT
+                        </p>
+
+                        <h2>
+                            Edit Profile
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+                <form
+                    id="editProfileForm"
+                    onsubmit="saveProfile(event)">
+
+
+                    <div class="form-group">
+
+                        <label for="editName">
+                            Full Name
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="editName"
+                                placeholder="Enter your name"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="editPhone">
+                            Phone Number
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input
+                                type="tel"
+                                id="editPhone"
+                                placeholder="Enter phone number"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div
+                        style="
+                        display:flex;
+                        gap:10px;
+                        ">
+
+
+                        <button
+                            type="submit"
+                            class="auth-button">
+
+                            Save Changes
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="profile-logout-btn"
+                            onclick="hideEditProfile()"
+                            style="
+                            width:100%;
+                            margin-top:0;
+                            ">
+
+                            Cancel
+
+                        </button>
+
+
+                    </div>
+
+
+                </form>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+     ===================================================== -->
+
+<footer>
+
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h2>
+                GlowBeauty
+            </h2>
+
+
+            <p>
+                Your destination for beauty,
+                skincare, makeup, haircare
+                and fragrance products.
+            </p>
+
+        </div>
+
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+
+            <a href="index.html">
+                Home
+            </a>
+
+
+            <a href="products.html">
+                Products
+            </a>
+
+
+            <a href="product-details.html">
+                Details
+            </a>
+
+
+            <a href="cart.html">
+                Cart
+            </a>
+
+        </div>
+
+
+
+        <div>
+
+            <h3>
+                Follow Us
+            </h3>
+
+
+            <div class="social-icons">
+
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+
+                <a href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="copyright">
+
+        © 2026 GlowBeauty.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
+
+<script src="script.js"></script>
+
+<script>
+
+/* =====================================================
+   LOAD PROFILE INFORMATION
+   ===================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const loggedIn =
+        localStorage.getItem("loggedIn");
+
+    /* Check login */
+
+    if (loggedIn !== "true") {
+
+        window.location.href = "login.html";
+
+        return;
+    }
+
+
+    /* ================= EMAIL ================= */
+
+    const email =
+        localStorage.getItem("userEmail") || "";
+
+
+    if (email) {
+
+        document.getElementById("profileEmail").textContent =
+            email;
+
+        document.getElementById("displayEmail").textContent =
+            email;
+
+    }
+
+
+    /* ================= NAME ================= */
+
+    const savedName =
+        localStorage.getItem("profileName");
+
+
+    if (savedName) {
+
+        document.getElementById("profileName").textContent =
+            savedName;
+
+        document.getElementById("displayName").textContent =
+            savedName;
+
+    }
+
+
+    /* ================= PHONE ================= */
+
+    const savedPhone =
+        localStorage.getItem("profilePhone");
+
+
+    if (savedPhone) {
+
+        document.getElementById("displayPhone").textContent =
+            savedPhone;
+
+    }
+
+
+    /* ================= LOAD PROFILE IMAGE ================= */
+
+    const savedImage =
+        localStorage.getItem("profileImage");
+
+
+    if (savedImage) {
+
+        const profilePicture =
+            document.querySelector(".profile-picture");
+
+
+        profilePicture.innerHTML =
+            `<img src="${savedImage}"
+                  alt="Profile Picture"
+                  style="
+                  width:100%;
+                  height:100%;
+                  object-fit:cover;
+                  border-radius:50%;
+                  ">`;
+
+    }
+
+});
+
+
+
+/* =====================================================
+   SHOW EDIT PROFILE
+   ===================================================== */
+
+function showEditProfile() {
+
+    const box =
+        document.getElementById("editProfileBox");
+
+
+    if (!box) {
+        return;
+    }
+
+
+    /* Show edit form */
+
+    box.style.display = "block";
+
+
+    /* Scroll to edit form */
+
+    box.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+
+    /* Get saved information */
+
+    const savedName =
+        localStorage.getItem("profileName") || "";
+
+
+    const savedPhone =
+        localStorage.getItem("profilePhone") || "";
+
+
+    /* Put existing information into form */
+
+    document.getElementById("editName").value =
+        savedName;
+
+
+    document.getElementById("editPhone").value =
+        savedPhone;
+
+}
+
+
+
+/* =====================================================
+   HIDE EDIT PROFILE
+   ===================================================== */
+
+function hideEditProfile() {
+
+    const box =
+        document.getElementById("editProfileBox");
+
+
+    if (!box) {
+        return;
+    }
+
+
+    box.style.display = "none";
+
+}
+
+
+
+/* =====================================================
+   SAVE PROFILE
+   ===================================================== */
+
+function saveProfile(event) {
+
+    event.preventDefault();
+
+
+    const name =
+        document.getElementById("editName")
+            .value
+            .trim();
+
+
+    const phone =
+        document.getElementById("editPhone")
+            .value
+            .trim();
+
+
+    /* Validate name */
+
+    if (name === "") {
+
+        alert("Please enter your full name.");
+
+        return;
+    }
+
+
+    /* Validate phone */
+
+    if (phone === "") {
+
+        alert("Please enter your phone number.");
+
+        return;
+    }
+
+
+    /* Save information */
+
+    localStorage.setItem(
+        "profileName",
+        name
+    );
+
+
+    localStorage.setItem(
+        "profilePhone",
+        phone
+    );
+
+
+    /* Update profile card */
+
+    document.getElementById(
+        "profileName"
+    ).textContent = name;
+
+
+    document.getElementById(
+        "displayName"
+    ).textContent = name;
+
+
+    document.getElementById(
+        "displayPhone"
+    ).textContent = phone;
+
+
+    /* Hide edit form */
+
+    hideEditProfile();
+
+
+    alert(
+        "Your profile has been updated successfully!"
+    );
+
+}
+
+
+
+/* =====================================================
+   PROFILE IMAGE
+   ===================================================== */
+
+const profileImageInput =
+    document.getElementById("profileImageInput");
+
+
+if (profileImageInput) {
+
+    profileImageInput.addEventListener(
+        "change",
+        function () {
+
+            const file =
+                this.files[0];
+
+
+            if (!file) {
+                return;
+            }
+
+
+            /* Check image type */
+
+            const allowedTypes = [
+                "image/jpeg",
+                "image/jpg",
+                "image/png"
+            ];
+
+
+            if (!allowedTypes.includes(file.type)) {
+
+                alert(
+                    "Please select a JPG, JPEG or PNG image."
+                );
+
+                this.value = "";
+
+                return;
+            }
+
+
+            /* Check image size */
+
+            if (file.size > 2 * 1024 * 1024) {
+
+                alert(
+                    "Image size must be less than 2 MB."
+                );
+
+                this.value = "";
+
+                return;
+            }
+
+
+            /* Create image preview */
+
+            const reader =
+                new FileReader();
+
+
+            reader.onload = function (event) {
+
+                const image =
+                    event.target.result;
+
+
+                const profilePicture =
+                    document.querySelector(
+                        ".profile-picture"
+                    );
+
+
+                profilePicture.innerHTML =
+                    `<img src="${image}"
+                          alt="Profile Picture"
+                          style="
+                          width:100%;
+                          height:100%;
+                          object-fit:cover;
+                          border-radius:50%;
+                          ">`;
+
+
+                /* Save image */
+
+                localStorage.setItem(
+                    "profileImage",
+                    image
+                );
+
+            };
+
+
+            reader.readAsDataURL(file);
+
+        }
+    );
+
+}
+
+</script>
+
+
+</body>
+
+</html>

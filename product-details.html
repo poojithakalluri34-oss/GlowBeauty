@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | GlowBeauty</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+     ===================================================== -->
+
+<header class="navbar">
+
+    <a href="index.html"
+       class="logo">
+
+        <i class="fa-solid fa-sparkles"></i>
+
+        GlowBeauty
+
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="products.html">
+            Products
+        </a>
+
+        <a href="product-details.html"
+           class="active">
+
+            Details
+
+        </a>
+
+        <a href="profile.html">
+            Profile
+        </a>
+
+    </nav>
+
+
+    <div class="nav-icons">
+
+        <a href="login.html"
+           title="Login">
+
+            <i class="fa-regular fa-user"></i>
+
+        </a>
+
+
+        <a href="cart.html"
+           title="Cart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     PAGE HEADER
+     ===================================================== -->
+
+<section class="page-header">
+
+    <p>
+        BEAUTY PRODUCT
+    </p>
+
+    <h1>
+        Product Details
+    </h1>
+
+    <p>
+        Discover everything about your favourite beauty product.
+    </p>
+
+</section>
+
+
+
+<!-- =====================================================
+     PRODUCT DETAILS
+     ===================================================== -->
+
+<section class="product-details">
+
+
+    <div class="product-details-container">
+
+
+        <!-- PRODUCT IMAGE -->
+
+        <div class="large-product-image">
+
+            <img src="images/velvet.webp" alt="Velvet Matte Lipstick">
+
+        </div>
+
+
+
+        <!-- PRODUCT INFORMATION -->
+
+        <div class="product-details-info">
+
+
+            <p class="product-category">
+                MAKEUP
+            </p>
+
+
+            <h1>
+                Velvet Matte Lipstick
+            </h1>
+
+
+            <div class="details-rating">
+
+                <span>
+                    ★★★★★
+                </span>
+                
+
+                <small>
+                    4.8 / 5 &nbsp; | &nbsp; 124 Reviews
+                </small>
+
+            </div>
+
+
+
+            <div class="details-price">
+
+                <span>
+                    ₹499
+                </span>
+
+                <del>
+                    ₹699
+                </del>
+
+                <strong>
+                    29% OFF
+                </strong>
+
+            </div>
+
+
+
+            <p class="details-description">
+
+                Experience rich, comfortable colour with our
+                Velvet Matte Lipstick. Its smooth formula glides
+                effortlessly onto your lips and provides a
+                beautiful matte finish that lasts throughout
+                the day.
+
+            </p>
+
+
+
+            <!-- FEATURES -->
+
+            <div class="product-features">
+
+                <h3>
+                    Product Benefits
+                </h3>
+
+
+                <ul>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Long-lasting colour
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Smooth matte finish
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Lightweight and comfortable
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-check"></i>
+                        Suitable for everyday use
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- STOCK -->
+
+            <p class="stock-status">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                In Stock
+
+            </p>
+
+
+
+            <!-- QUANTITY -->
+
+            <div class="quantity-section">
+
+                <strong>
+                    Quantity:
+                </strong>
+
+
+                <div class="quantity-control">
+
+                    <button
+                        type="button"
+                        onclick="decreaseDetailQuantity()">
+
+                        −
+
+                    </button>
+
+
+                    <input
+                        type="number"
+                        id="detailQuantity"
+                        value="1"
+                        min="1"
+                        readonly>
+
+
+                    <button
+                        type="button"
+                        onclick="increaseDetailQuantity()">
+
+                        +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ACTION BUTTONS -->
+
+            <div class="product-actions">
+
+
+                <button
+                    type="button"
+                    class="add-cart-btn"
+                    onclick="addDetailProductToCart()">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                    Add to Cart
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="buy-now-btn"
+                    onclick="buyDetailProductNow()">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    Buy Now
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- EXTRA INFORMATION -->
+
+            <div class="product-extra-info">
+
+
+                <div>
+
+                    <i class="fa-solid fa-truck"></i>
+
+                    <span>
+                        Free delivery on orders above ₹999
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                    <span>
+                        Easy 7-day returns
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <span>
+                        Secure and safe payment
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     DESCRIPTION / INGREDIENTS / REVIEWS
+     ===================================================== -->
+
+<section class="product-description-section">
+
+
+    <div class="description-container">
+
+
+        <!-- TABS -->
+
+        <div class="description-tabs">
+
+            <button
+                type="button"
+                class="description-tab active"
+                onclick="showProductTab('description', this)">
+
+                Description
+
+            </button>
+
+
+            <button
+                type="button"
+                class="description-tab"
+                onclick="showProductTab('ingredients', this)">
+
+                Ingredients
+
+            </button>
+
+
+            <button
+                type="button"
+                class="description-tab"
+                onclick="showProductTab('reviews', this)">
+
+                Reviews
+
+            </button>
+
+        </div>
+
+
+
+        <!-- DESCRIPTION -->
+
+        <div
+            id="description"
+            class="description-content product-tab-content">
+
+            <h2>
+                About Velvet Matte Lipstick
+            </h2>
+
+
+            <p>
+
+                Velvet Matte Lipstick is designed to provide
+                intense colour with a soft and comfortable
+                matte finish.
+
+            </p>
+
+
+            <p>
+
+                The creamy texture makes application smooth
+                and effortless while providing long-lasting
+                colour for your everyday beauty look.
+
+            </p>
+
+
+            <p>
+
+                Perfect for college, work, parties and
+                special occasions.
+
+            </p>
+
+        </div>
+
+
+
+        <!-- INGREDIENTS -->
+
+        <div
+            id="ingredients"
+            class="description-content product-tab-content"
+            style="display:none;">
+
+            <h2>
+                Ingredients
+            </h2>
+
+
+            <p>
+
+                The product contains carefully selected
+                cosmetic ingredients designed for a smooth
+                and comfortable application.
+
+            </p>
+
+
+            <ul style="
+                padding-left:20px;
+                color:#666;
+                line-height:2;
+            ">
+
+                <li>
+                    Vitamin E
+                </li>
+
+                <li>
+                    Natural oils
+                </li>
+
+                <li>
+                    Conditioning waxes
+                </li>
+
+                <li>
+                    Cosmetic pigments
+                </li>
+
+                <li>
+                    Moisturizing ingredients
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- REVIEWS -->
+
+        <div
+            id="reviews"
+            class="description-content product-tab-content"
+            style="display:none;">
+
+            <h2>
+                Customer Reviews
+            </h2>
+
+
+            <div style="
+                background:white;
+                padding:20px;
+                border-radius:12px;
+                margin-bottom:15px;
+                border:1px solid #f0dce4;
+            ">
+
+                <strong>
+                    Priya
+                </strong>
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+                <p>
+                    Beautiful colour and very smooth
+                    application. I really liked it.
+                </p>
+
+            </div>
+
+
+            <div style="
+                background:white;
+                padding:20px;
+                border-radius:12px;
+                margin-bottom:15px;
+                border:1px solid #f0dce4;
+            ">
+
+                <strong>
+                    Ananya
+                </strong>
+
+                <div class="rating">
+                    ★★★★☆
+                </div>
+
+                <p>
+                    Good matte finish and comfortable
+                    to wear throughout the day.
+                </p>
+
+            </div>
+
+
+            <div style="
+                background:white;
+                padding:20px;
+                border-radius:12px;
+                border:1px solid #f0dce4;
+            ">
+
+                <strong>
+                    Sneha
+                </strong>
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+                <p>
+                    The shade is beautiful and the
+                    lipstick lasts for a long time.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     RELATED PRODUCTS
+     8 PRODUCTS
+     ===================================================== -->
+
+<section class="section">
+
+
+    <div class="section-title">
+
+        <p>
+            YOU MAY ALSO LIKE
+        </p>
+
+        <h2>
+            Related Beauty Products
+        </h2>
+
+    </div>
+
+
+
+    <div class="product-container">
+
+
+        <!-- 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    Popular
+                </span>
+
+                <img src="images/rose.webp" alt="Rose Lipstick">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    Makeup
+                </p>
+
+                <h3>
+                    Rose Lipstick
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+                <p class="product-description">
+                    Smooth long-lasting lipstick.
+                </p>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹349
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="rose-lipstick"
+                        data-name="Rose Lipstick"
+                        data-price="349"
+                        data-image=""
+                        onclick="addToCart(this)">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img src="images/glow.webp" alt="Glow Face Serum">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    Skincare
+                </p>
+
+                <h3>
+                    Glow Face Serum
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+                <p class="product-description">
+                    Lightweight glowing skin serum.
+                </p>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹499
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="glow-face-serum"
+                        data-name="Glow Face Serum"
+                        data-price="499"
+                        data-image=""
+                        onclick="addToCart(this)">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img src="images/gentle.jpg" alt="Gentle Face Wash">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    Skincare
+                </p>
+
+                <h3>
+                    Gentle Face Wash
+                </h3>
+
+                <div class="rating">
+                    ★★★★☆
+                </div>
+
+                <p class="product-description">
+                    Gentle cleanser for daily use.
+                </p>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹299
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="gentle-face-wash"
+                        data-name="Gentle Face Wash"
+                        data-price="299"
+                        data-image=""
+                        onclick="addToCart(this)">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img src="images/hydrating.webp" alt="Hydrating Moisturizer">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    Skincare
+                </p>
+
+                <h3>
+                    Hydrating Moisturizer
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+                <p class="product-description">
+                    Deep hydration for soft skin.
+                </p>
+
+
+                <div class="product-bottom">
+
+                    <span class="price">
+                        ₹449
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="hydrating-moisturizer"
+                        data-name="Hydrating Moisturizer"
+                        data-price="449"
+                        data-image=""
+                        onclick="addToCart(this)">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+     ===================================================== -->
+
+<footer>
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h2>
+                GlowBeauty
+            </h2>
+
+
+            <p>
+                Your destination for beauty,
+                skincare, makeup, haircare
+                and fragrance products.
+            </p>
+
+        </div>
+
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+
+            <a href="index.html">
+                Home
+            </a>
+
+
+            <a href="products.html">
+                Products
+            </a>
+
+
+            <a href="product-details.html">
+                Details
+            </a>
+
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+        </div>
+
+
+
+        <div>
+
+            <h3>
+                Follow Us
+            </h3>
+
+
+            <div class="social-icons">
+
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+
+                <a href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="copyright">
+
+        © 2026 GlowBeauty.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
+
+<script src="script.js"></script>
+
+
+<script>
+
+/* ================= DETAIL QUANTITY ================= */
+
+function increaseDetailQuantity() {
+
+    const input =
+        document.getElementById("detailQuantity");
+
+    let quantity =
+        parseInt(input.value);
+
+    quantity++;
+
+    input.value = quantity;
+
+}
+
+
+function decreaseDetailQuantity() {
+
+    const input =
+        document.getElementById("detailQuantity");
+
+    let quantity =
+        parseInt(input.value);
+
+    if (quantity > 1) {
+
+        quantity--;
+
+    }
+
+    input.value = quantity;
+
+}
+
+
+
+/* ================= ADD DETAIL PRODUCT ================= */
+
+function addDetailProductToCart() {
+
+    const quantity =
+        parseInt(
+            document.getElementById("detailQuantity").value
+        );
+
+
+    let cart =
+        JSON.parse(localStorage.getItem("cart")) || [];
+
+
+    const existingProduct =
+        cart.find(function(item) {
+
+            return item.id === "velvet-matte-lipstick";
+
+        });
+
+
+    if (existingProduct) {
+
+        existingProduct.quantity += quantity;
+
+    } else {
+
+        cart.push({
+
+            id: "velvet-matte-lipstick",
+
+            name: "Velvet Matte Lipstick",
+
+            price: 499,
+
+            image: "",
+
+            quantity: quantity
+
+        });
+
+    }
+
+
+    localStorage.setItem(
+        "cart",
+        JSON.stringify(cart)
+    );
+
+
+    if (typeof updateCartCount === "function") {
+
+        updateCartCount();
+
+    }
+
+
+    alert(
+        "Velvet Matte Lipstick added to your cart!"
+    );
+
+}
+
+
+
+/* ================= BUY NOW ================= */
+
+function buyDetailProductNow() {
+
+    addDetailProductToCart();
+
+
+    setTimeout(function() {
+
+        window.location.href =
+            "cart.html";
+
+    }, 300);
+
+}
+
+
+
+/* ================= TABS ================= */
+
+function showProductTab(tabId, button) {
+
+
+    const contents =
+        document.querySelectorAll(
+            ".product-tab-content"
+        );
+
+
+    contents.forEach(function(content) {
+
+        content.style.display = "none";
+
+    });
+
+
+    const selected =
+        document.getElementById(tabId);
+
+
+    if (selected) {
+
+        selected.style.display = "block";
+
+    }
+
+
+    const buttons =
+        document.querySelectorAll(
+            ".description-tab"
+        );
+
+
+    buttons.forEach(function(btn) {
+
+        btn.classList.remove("active");
+
+    });
+
+
+    button.classList.add("active");
+
+}
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | GlowBeauty</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+
+        <i class="fa-solid fa-sparkles"></i>
+
+        GlowBeauty
+
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="products.html">
+            Products
+        </a>
+
+        <a href="products.html">
+            Categories
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html" class="active">
+            Contact
+        </a>
+
+    </nav>
+
+
+    <div class="nav-icons">
+
+        <a href="profile.html" title="My Profile">
+
+            <i class="fa-regular fa-user"></i>
+
+        </a>
+
+
+        <a href="cart.html" title="My Cart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="page-header">
+
+    <p>
+        WE'D LOVE TO HEAR FROM YOU
+    </p>
+
+    <h1>
+        Contact GlowBeauty
+    </h1>
+
+    <p>
+        Have a question about our beauty products?
+        We're here to help.
+    </p>
+
+</section>
+
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section">
+
+    <div class="contact-container">
+
+
+        <!-- ================= CONTACT INFORMATION ================= -->
+
+        <div class="contact-info">
+
+            <p class="section-label">
+                GET IN TOUCH
+            </p>
+
+            <h2>
+                Let's Talk Beauty
+            </h2>
+
+            <p class="contact-description">
+
+                Whether you have a question about our products,
+                your order, or anything else, our team is ready
+                to help you.
+
+            </p>
+
+
+            <!-- EMAIL -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Email Us
+                    </h3>
+
+                    <p>
+                        support@glowbeauty.com
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PHONE -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Call Us
+                    </h3>
+
+                    <p>
+                        +91 98765 43210
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- LOCATION -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Visit Us
+                    </h3>
+
+                    <p>
+                        Visakhapatnam, Andhra Pradesh
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- WORKING HOURS -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Working Hours
+                    </h3>
+
+                    <p>
+                        Monday - Saturday
+                    </p>
+
+                    <p>
+                        9:00 AM - 6:00 PM
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= CONTACT FORM ================= -->
+
+        <div class="contact-form-container">
+
+            <p class="section-label">
+                SEND A MESSAGE
+            </p>
+
+            <h2>
+                How Can We Help?
+            </h2>
+
+
+            <form id="contactForm"
+                  onsubmit="submitContactForm(event)">
+
+
+                <!-- NAME -->
+
+                <div class="form-group">
+
+                    <label for="contactName">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="contactEmail">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+
+                <!-- SUBJECT -->
+
+                <div class="form-group">
+
+                    <label for="contactSubject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        placeholder="What is your message about?"
+                        required>
+
+                </div>
+
+
+
+                <!-- MESSAGE -->
+
+                <div class="form-group">
+
+                    <label for="contactMessage">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="contactMessage"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required></textarea>
+
+                </div>
+
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    class="contact-submit-btn">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FAQ / SUPPORT ================= -->
+
+<section class="contact-support">
+
+    <div class="support-content">
+
+        <p class="section-label">
+            GLOWBEAUTY SUPPORT
+        </p>
+
+        <h2>
+            We're Here For You
+        </h2>
+
+        <p>
+
+            Need help choosing a product?
+            Want to know more about an order?
+            Our customer support team is happy to assist you.
+
+        </p>
+
+
+        <a href="products.html"
+           class="btn">
+
+            <i class="fa-solid fa-sparkles"></i>
+
+            Explore Products
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+
+        <!-- BRAND -->
+
+        <div>
+
+            <h2>
+                GlowBeauty
+            </h2>
+
+            <p>
+
+                Your destination for beauty,
+                skincare, makeup, haircare
+                and fragrance products.
+
+            </p>
+
+        </div>
+
+
+
+        <!-- QUICK LINKS -->
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="product-details.html?id=lipstick01">
+                Details
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </div>
+
+
+
+        <!-- ACCOUNT -->
+
+        <div>
+
+            <h3>
+                My Account
+            </h3>
+
+            <a href="profile.html">
+                My Profile
+            </a>
+
+            <a href="cart.html">
+                Shopping Cart
+            </a>
+
+            <a href="login.html">
+                Login
+            </a>
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 GlowBeauty.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

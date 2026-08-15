@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Products | GlowBeauty</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+     ===================================================== -->
+
+<header class="navbar">
+
+
+    <a href="index.html"
+       class="logo">
+
+        <i class="fa-solid fa-sparkles"></i>
+
+        GlowBeauty
+
+    </a>
+
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+
+        <a href="products.html"
+           class="active">
+
+            Products
+
+        </a>
+
+
+        <a href="product-details.html">
+
+            Details
+
+        </a>
+
+
+        <a href="profile.html">
+
+            Profile
+
+        </a>
+
+    </nav>
+
+
+
+    <div class="nav-icons">
+
+
+        <a href="profile.html"
+           title="Profile">
+
+            <i class="fa-regular fa-user"></i>
+
+        </a>
+
+
+        <a href="cart.html"
+           title="Cart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+        </a>
+
+
+    </div>
+
+
+</header>
+
+
+
+<!-- =====================================================
+     PAGE HEADER
+     ===================================================== -->
+
+<section class="page-header">
+
+
+    <p>
+        GLOWBEAUTY COLLECTION
+    </p>
+
+
+    <h1>
+        Beauty Products
+    </h1>
+
+
+    <p>
+        Discover skincare, makeup, haircare and fragrances.
+    </p>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     SEARCH AND FILTERS
+     ===================================================== -->
+
+<section class="product-controls">
+
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+
+        <input
+            type="text"
+            id="productSearch"
+            placeholder="Search products by name or category...">
+
+
+    </div>
+
+
+
+    <!-- FILTER BUTTONS -->
+
+    <div class="filter-buttons">
+
+
+        <button
+            class="filter-btn active"
+            data-category="all"
+            type="button">
+
+            All Products
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            data-category="makeup"
+            type="button">
+
+            Makeup
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            data-category="skincare"
+            type="button">
+
+            Skincare
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            data-category="haircare"
+            type="button">
+
+            Haircare
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            data-category="fragrance"
+            type="button">
+
+            Fragrance
+
+        </button>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     PRODUCTS
+     ===================================================== -->
+
+<section class="products-section">
+
+
+    <div class="product-container"
+         id="productsContainer">
+
+
+
+        <!-- =================================================
+             MAKEUP 1
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="makeup">
+
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    Bestseller
+                </span>
+
+                <img src="images/velvet.webp" alt="Velvet Matte Lipstick">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Makeup
+                </p>
+
+
+                <h3>
+                    Velvet Matte Lipstick
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+
+                <p class="product-description">
+                    Smooth matte lipstick with
+                    rich and long-lasting color.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹499
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="makeup01"
+                        data-name="Velvet Matte Lipstick"
+                        data-price="499"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=makeup01"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             MAKEUP 2
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="makeup">
+
+
+            <div class="product-image">
+
+                <img src="images/rosyglow.webp" alt="Rose Glow Blush">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Makeup
+                </p>
+
+
+                <h3>
+                    Rose Glow Blush
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★☆
+                </div>
+
+
+                <p class="product-description">
+                    Soft pink blush for a
+                    natural and radiant look.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹399
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="makeup02"
+                        data-name="Rose Glow Blush"
+                        data-price="399"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=makeup02"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             MAKEUP 3
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="makeup">
+
+
+            <div class="product-image">
+
+               <img src="images/longstay.webp" alt="Long Stay Mascara">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Makeup
+                </p>
+
+
+                <h3>
+                    Long Stay Mascara
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+
+                <p class="product-description">
+                    Smudge-resistant mascara
+                    for fuller-looking lashes.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹449
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="makeup03"
+                        data-name="Long Stay Mascara"
+                        data-price="449"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=makeup03"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             MAKEUP 4
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="makeup">
+
+
+            <div class="product-image">
+
+               <img src="images/naturalfound.webp" alt="Natural Glow Foundation">
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Makeup
+                </p>
+
+
+                <h3>
+                    Natural Glow Foundation
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★☆
+                </div>
+
+
+                <p class="product-description">
+                    Lightweight foundation
+                    with smooth natural coverage.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹699
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="makeup04"
+                        data-name="Natural Glow Foundation"
+                        data-price="699"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=makeup04"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             SKINCARE 1
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="skincare">
+
+
+            <div class="product-image">
+
+                <span class="product-badge">
+                    Bestseller
+                </span>
+
+                <img src="images/glow.webp" alt="Glow Face Serum">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Skincare
+                </p>
+
+
+                <h3>
+                    Glow Face Serum
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+
+                <p class="product-description">
+                    Lightweight serum for
+                    healthy and glowing skin.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹499
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="skincare01"
+                        data-name="Glow Face Serum"
+                        data-price="499"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=skincare01"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             SKINCARE 2
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="skincare">
+
+
+            <div class="product-image">
+
+                <img src="images/hydrating.webp" alt="Hydrating Face Serum">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Skincare
+                </p>
+
+
+                <h3>
+                    Hydrating Face Serum
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+
+                <p class="product-description">
+                    Deeply hydrating serum
+                    for soft and fresh skin.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹699
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="skincare02"
+                        data-name="Hydrating Face Serum"
+                        data-price="699"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=skincare02"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             SKINCARE 3
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="skincare">
+
+
+            <div class="product-image">
+
+                <img src="images/gentle.jpg" alt="Gentle Face Wash">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Skincare
+                </p>
+
+
+                <h3>
+                    Gentle Face Wash
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★☆
+                </div>
+
+
+                <p class="product-description">
+                    Gentle daily cleanser
+                    for clean and refreshed skin.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹299
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="skincare03"
+                        data-name="Gentle Face Wash"
+                        data-price="299"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=skincare03"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             SKINCARE 4
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="skincare">
+
+
+            <div class="product-image">
+
+                <img src="images/softglow.webp" alt="Soft Glow Moisturizer">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Skincare
+                </p>
+
+
+                <h3>
+                    Soft Glow Moisturizer
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+
+                <p class="product-description">
+                    Daily moisturizer that
+                    keeps skin soft and nourished.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹549
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="skincare04"
+                        data-name="Soft Glow Moisturizer"
+                        data-price="549"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=skincare04"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             HAIRCARE 1
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="haircare">
+
+
+            <div class="product-image">
+
+                <img src="images/nourish.webp" alt="Nourish Hair Oil">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Haircare
+                </p>
+
+
+                <h3>
+                    Nourish Hair Oil
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★☆
+                </div>
+
+
+                <p class="product-description">
+                    Nourishing hair oil
+                    for soft and healthy hair.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹399
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="haircare01"
+                        data-name="Nourish Hair Oil"
+                        data-price="399"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=haircare01"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             HAIRCARE 2
+             ================================================= -->
+
+        <div class="product-card"
+             data-category="haircare">
+
+
+            <div class="product-image">
+
+                <img src="images/silky.webp" alt="Silky Hair Shampoo">
+
+            </div>
+
+
+            <div class="product-info">
+
+
+                <p class="product-category">
+                    Haircare
+                </p>
+
+
+                <h3>
+                    Silky Hair Shampoo
+                </h3>
+
+
+                <div class="rating">
+                    ★★★★★
+                </div>
+
+
+                <p class="product-description">
+                    Gentle shampoo for
+                    smooth and shiny hair.
+                </p>
+
+
+                <div class="product-bottom">
+
+
+                    <span class="price">
+                        ₹449
+                    </span>
+
+
+                    <button
+                        type="button"
+                        data-id="haircare02"
+                        data-name="Silky Hair Shampoo"
+                        data-price="449"
+                        data-image=""
+                        onclick="addToCart(this)"
+                        title="Add to Cart">
+
+                        <i class="fa-solid fa-cart-plus"></i>
+
+                    </button>
+
+
+                </div>
+
+
+                <a
+                    href="product-details.html?id=haircare02"
+                    class="product-details-link">
+
+                    View Details →
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+        <!-- ================= HAIRCARE PRODUCT 3 ================= -->
+
+<div class="product-card" data-category="haircare">
+
+    <div class="product-image">
+
+        <img src="images/nourish.webp" alt="Nourish Hair Oil">
+
+    </div>
+
+    <div class="product-info">
+
+        <p class="product-category">
+            Haircare
+        </p>
+
+        <h3>
+            Nourish Hair Oil
+        </h3>
+
+        <div class="rating">
+            ★★★★☆
+        </div>
+
+        <p class="product-description">
+            Nourishing hair oil for
+            soft, shiny and healthy hair.
+        </p>
+
+        <div class="product-bottom">
+
+            <span class="price">
+                ₹399
+            </span>
+
+            <button
+                onclick="addToCart(this)"
+                data-id="hair03"
+                data-name="Nourish Hair Oil"
+                data-price="399"
+                data-image="">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= HAIRCARE PRODUCT 4 ================= -->
+
+<div class="product-card" data-category="haircare">
+
+    <div class="product-image">
+
+        <span class="product-badge">
+            Bestseller
+        </span>
+
+        <img src="images/smoothhair.webp" alt="Smooth Hair Conditioner">
+
+    </div>
+
+    <div class="product-info">
+
+        <p class="product-category">
+            Haircare
+        </p>
+
+        <h3>
+            Smooth Hair Conditioner
+        </h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p class="product-description">
+            Nourishing conditioner for
+            smooth, soft and manageable hair.
+        </p>
+
+        <div class="product-bottom">
+
+            <span class="price">
+                ₹449
+            </span>
+
+            <button
+                onclick="addToCart(this)"
+                data-id="hair04"
+                data-name="Smooth Hair Conditioner"
+                data-price="449"
+                data-image="">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     FRAGRANCE PRODUCTS
+     ===================================================== -->
+
+
+<!-- ================= FRAGRANCE PRODUCT 1 ================= -->
+
+<div class="product-card" data-category="fragrance">
+
+    <div class="product-image">
+
+        <span class="product-badge">
+            New
+        </span>
+
+        <img src="images/floral.webp" alt="Floral Mist">
+
+    </div>
+
+    <div class="product-info">
+
+        <p class="product-category">
+            Fragrance
+        </p>
+
+        <h3>
+            Floral Mist
+        </h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p class="product-description">
+            A fresh floral fragrance
+            for everyday wear.
+        </p>
+
+        <div class="product-bottom">
+
+            <span class="price">
+                ₹599
+            </span>
+
+            <button
+                onclick="addToCart(this)"
+                data-id="fragrance01"
+                data-name="Floral Mist"
+                data-price="599"
+                data-image="">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= FRAGRANCE PRODUCT 2 ================= -->
+
+<div class="product-card" data-category="fragrance">
+
+    <div class="product-image">
+
+        <img src="images/roseblossom.webp" alt="Rose Blossom Perfume">
+
+    </div>
+
+    <div class="product-info">
+
+        <p class="product-category">
+            Fragrance
+        </p>
+
+        <h3>
+            Rose Blossom Perfume
+        </h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p class="product-description">
+            Elegant rose fragrance with
+            a soft and refreshing aroma.
+        </p>
+
+        <div class="product-bottom">
+
+            <span class="price">
+                ₹699
+            </span>
+
+            <button
+                onclick="addToCart(this)"
+                data-id="fragrance02"
+                data-name="Rose Blossom Perfume"
+                data-price="699"
+                data-image="">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= FRAGRANCE PRODUCT 3 ================= -->
+
+<div class="product-card" data-category="fragrance">
+
+    <div class="product-image">
+
+        <img src="images/vanilla dream.webp" alt="Vanilla Dream">
+
+    </div>
+
+    <div class="product-info">
+
+        <p class="product-category">
+            Fragrance
+        </p>
+
+        <h3>
+            Vanilla Dream
+        </h3>
+
+        <div class="rating">
+            ★★★★☆
+        </div>
+
+        <p class="product-description">
+            Sweet vanilla fragrance with
+            a warm and comforting scent.
+        </p>
+
+        <div class="product-bottom">
+
+            <span class="price">
+                ₹749
+            </span>
+
+            <button
+                onclick="addToCart(this)"
+                data-id="fragrance03"
+                data-name="Vanilla Dream"
+                data-price="749"
+                data-image="">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= FRAGRANCE PRODUCT 4 ================= -->
+
+<div class="product-card" data-category="fragrance">
+
+    <div class="product-image">
+
+        <span class="product-badge">
+            Popular
+        </span>
+        <img src="images/luxury.webp" alt="Luxury Bloom">
+
+    </div>
+
+    <div class="product-info">
+
+        <p class="product-category">
+            Fragrance
+        </p>
+
+        <h3>
+            Luxury Bloom
+        </h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p class="product-description">
+            A luxurious everyday fragrance
+            with a beautiful floral aroma.
+        </p>
+
+        <div class="product-bottom">
+
+            <span class="price">
+                ₹799
+            </span>
+
+            <button
+                onclick="addToCart(this)"
+                data-id="fragrance04"
+                data-name="Luxury Bloom"
+                data-price="799"
+                data-image="">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+<!-- END PRODUCT CONTAINER -->
+
+</section>
+<!-- END PRODUCTS SECTION -->
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+
+            <h2>
+                GlowBeauty
+            </h2>
+
+            <p>
+                Your destination for beauty,
+                skincare, makeup, haircare
+                and fragrance products.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="product-details.html">
+                Details
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Follow Us
+            </h3>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 GlowBeauty.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
